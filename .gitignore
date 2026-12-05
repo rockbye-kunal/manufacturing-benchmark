@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+results/
+*.zip
+# never commit the hidden test set or its seeds
+benchmark-hidden/
+TEMPLATE_SEEDS.json
+data/raw/

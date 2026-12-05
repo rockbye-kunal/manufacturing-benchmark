@@ -1,0 +1,114 @@
+shipment,lot,customer,qty,date
+S-91004,M-6303,Delta Two-Wheelers,239,2026-11-03
+S-91011,M-6305,Northline Auto,191,2026-11-26
+S-91012,M-6308,Pioneer Buses,204,2026-11-27
+S-91013,M-6312,Northline Auto,62,2026-11-24
+S-91019,M-6319,Bluewater Marine,155,2026-11-29
+S-91028,M-6321,Delta Two-Wheelers,264,2026-11-19
+S-91034,M-6323,Delta Two-Wheelers,127,2026-11-08
+S-91038,M-6325,Sunrise Three-Wheelers,204,2026-11-10
+S-91039,M-6326,Northline Auto,181,2026-11-30
+S-91043,M-6326,Orbit Agri Machines,180,2026-11-05
+S-91046,M-6328,Pioneer Buses,292,2026-11-25
+S-91048,M-6330,Delta Two-Wheelers,227,2026-11-06
+S-91051,M-6330,Hillcrest Tractors,250,2026-11-07
+S-91058,M-6332,Pioneer Buses,218,2026-11-06
+S-91067,M-6339,Lakeside Cranes,297,2026-11-22
+S-91071,M-6340,Saffron Rail Components,294,2026-11-27
+S-91078,M-6340,Delta Two-Wheelers,144,2026-11-14
+S-91086,M-6342,Delta Two-Wheelers,200,2026-11-06
+S-91091,M-6345,Hillcrest Tractors,166,2026-11-08
+S-91092,M-6346,Delta Two-Wheelers,240,2026-11-22
+S-91100,M-6348,Pioneer Buses,224,2026-11-03
+S-91108,M-6354,Kestrel Trucks,180,2026-11-19
+S-91114,M-6357,Coastal Forklifts,102,2026-11-09
+S-91122,M-6359,Hillcrest Tractors,131,2026-11-12
+S-91131,M-6365,Northline Auto,195,2026-11-27
+S-91132,M-6365,Kestrel Trucks,153,2026-11-19
+S-91140,M-6372,Northline Auto,299,2026-11-05
+S-91148,M-6375,Pioneer Buses,165,2026-11-27
+S-91153,M-6384,Bluewater Marine,95,2026-11-04
+S-91161,M-6388,Coastal Forklifts,273,2026-11-21
+S-91165,M-6391,Orbit Agri Machines,109,2026-11-05
+S-91174,M-6393,Northline Auto,210,2026-11-21
+S-91179,M-6396,Kestrel Trucks,144,2026-11-22
+S-91187,M-6397,Pioneer Buses,176,2026-11-04
+S-91195,M-6397,Lakeside Cranes,153,2026-11-08
+S-91201,M-6400,Delta Two-Wheelers,261,2026-11-20
+S-91204,M-6400,Delta Two-Wheelers,154,2026-11-30
+S-91211,M-6406,Coastal Forklifts,106,2026-11-20
+S-91219,M-6406,Pioneer Buses,121,2026-11-25
+S-91220,M-6414,Orbit Agri Machines,273,2026-11-03
+S-91227,M-6417,Pioneer Buses,62,2026-11-18
+S-91236,M-6430,Northline Auto,125,2026-11-26
+S-91245,M-6436,Sunrise Three-Wheelers,116,2026-11-25
+S-91253,M-6436,Delta Two-Wheelers,152,2026-11-29
+S-91259,M-6448,Kestrel Trucks,162,2026-11-24
+S-91265,M-6452,Delta Two-Wheelers,95,2026-11-29
+S-91269,M-6455,Delta Two-Wheelers,168,2026-11-11
+S-91277,M-6456,Kestrel Trucks,224,2026-11-08
+S-91283,M-6459,Hillcrest Tractors,175,2026-11-07
+S-91290,M-6465,Northline Auto,129,2026-11-22
+S-91291,M-6465,Northline Auto,203,2026-11-07
+S-91299,M-6467,Northline Auto,225,2026-11-13
+S-91303,M-6470,Orbit Agri Machines,120,2026-11-16
+S-91312,M-6470,Northline Auto,212,2026-11-27
+S-91316,M-6471,Saffron Rail Components,236,2026-11-07
+S-91317,M-6474,Lakeside Cranes,174,2026-11-04
+S-91326,M-6476,Pioneer Buses,286,2026-11-22
+S-91329,M-6483,Lakeside Cranes,73,2026-11-14
+S-91336,M-6490,Saffron Rail Components,263,2026-11-27
+S-91340,M-6490,Sunrise Three-Wheelers,89,2026-11-30
+S-91345,M-6493,Pioneer Buses,196,2026-11-11
+S-91348,M-6501,Northline Auto,64,2026-11-03
+S-91357,M-6501,Northline Auto,107,2026-11-09
+S-91360,M-6504,Delta Two-Wheelers,90,2026-11-15
+S-91361,M-6507,Kestrel Trucks,181,2026-11-28
+S-91363,M-6507,Northline Auto,273,2026-11-05
+S-91366,M-6509,Sunrise Three-Wheelers,70,2026-11-07
+S-91373,M-6513,Delta Two-Wheelers,200,2026-11-18
+S-91382,M-6517,Lakeside Cranes,272,2026-11-22
+S-91388,M-6520,Sunrise Three-Wheelers,146,2026-11-15
+S-91392,M-6522,Pioneer Buses,80,2026-11-22
+S-91399,M-6524,Kestrel Trucks,234,2026-11-30
+S-91400,M-6524,Northline Auto,200,2026-11-24
+S-91408,M-6529,Pioneer Buses,149,2026-11-12
+S-91409,M-6529,Lakeside Cranes,216,2026-11-27
+S-91415,M-6532,Delta Two-Wheelers,92,2026-11-14
+S-91421,M-6532,Delta Two-Wheelers,65,2026-11-20
+S-91425,M-6535,Kestrel Trucks,206,2026-11-08
+S-91434,M-6537,Coastal Forklifts,254,2026-11-21
+S-91438,M-6541,Pioneer Buses,187,2026-11-21
+S-91447,M-6541,Lakeside Cranes,150,2026-11-05
+S-91454,M-6546,Lakeside Cranes,144,2026-11-27
+S-91461,M-6547,Delta Two-Wheelers,168,2026-11-03
+S-91470,M-6547,Saffron Rail Components,281,2026-11-16
+S-91477,M-6553,Saffron Rail Components,192,2026-11-20
+S-91479,M-6556,Pioneer Buses,256,2026-11-20
+S-91485,M-6565,Pioneer Buses,228,2026-11-10
+S-91488,M-6567,Pioneer Buses,140,2026-11-17
+S-91489,M-6569,Northline Auto,297,2026-11-18
+S-91495,M-6570,Saffron Rail Components,146,2026-11-19
+S-91498,M-6570,Saffron Rail Components,52,2026-11-20
+S-91504,M-6574,Saffron Rail Components,57,2026-11-09
+S-91505,M-6577,Lakeside Cranes,240,2026-11-24
+S-91511,M-6581,Northline Auto,142,2026-11-04
+S-91514,M-6585,Saffron Rail Components,297,2026-11-14
+S-91517,M-6592,Lakeside Cranes,51,2026-11-25
+S-91522,M-6595,Pioneer Buses,51,2026-11-14
+S-91529,M-6595,Coastal Forklifts,262,2026-11-07
+S-91530,M-6598,Delta Two-Wheelers,229,2026-11-10
+S-91535,M-6601,Vasant Motors,101,2026-11-08
+S-91536,M-6603,Pioneer Buses,169,2026-11-22
+S-91544,M-6603,Pioneer Buses,113,2026-11-17
+S-91550,M-6611,Lakeside Cranes,274,2026-11-27
+S-91559,M-6612,Northline Auto,271,2026-11-23
+S-91565,M-6612,Northline Auto,56,2026-11-08
+S-91572,M-6613,Pioneer Buses,225,2026-11-06
+S-91579,M-6616,Northline Auto,274,2026-11-04
+S-91582,M-6628,Granite Mining Equipment,227,2026-11-14
+S-91589,R-8825,Pioneer Buses,85,2026-11-06
+S-91597,R-8825,Coastal Forklifts,289,2026-11-28
+S-91604,R-8827,Pioneer Buses,96,2026-11-18
+S-91609,R-8827,Lakeside Cranes,154,2026-11-03
+S-91615,R-8828,Meridian EV,234,2026-11-13

@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "preload_kn": 100.83333333333334,
+  "pct_of_yield": 58.38641188959661,
+  "clamp_kn": 605.0,
+  "clamp_exceeds_load": "no"
+ },
+ "seed": 216824116472992
+}

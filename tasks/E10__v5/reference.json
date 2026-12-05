@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "break_even_units": 85294.11764705883,
+  "cost_manual_rs": 3809400.0,
+  "cost_robot_rs": 5553400.0,
+  "cheaper": "manual"
+ },
+ "seed": 137862266940413
+}

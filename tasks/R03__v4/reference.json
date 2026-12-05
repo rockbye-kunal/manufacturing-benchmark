@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "lead_time_mean_demand": 1.7446153846153847,
+  "s_low": 4,
+  "s_high": 5,
+  "expected_backorders": 0.04427105581184762
+ },
+ "seed": 203210407085050
+}

@@ -1,0 +1,16 @@
+{
+ "answer": {
+  "duration": 41,
+  "critical": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "I",
+   "J"
+  ],
+  "float_of_G": 9
+ },
+ "seed": 266573453665438
+}

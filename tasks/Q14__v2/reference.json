@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "signal_reading": 24,
+  "direction": "up",
+  "shift_start_reading": 17,
+  "estimated_mean": 18.646250000000002
+ },
+ "seed": 123620334788349
+}
