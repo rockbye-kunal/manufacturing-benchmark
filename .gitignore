@@ -6,3 +6,5 @@ results/
 benchmark-hidden/
 TEMPLATE_SEEDS.json
 data/raw/
+*.egg-info/
+build/

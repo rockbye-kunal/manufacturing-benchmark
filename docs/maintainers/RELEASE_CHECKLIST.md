@@ -1,6 +1,6 @@
 # Before going public
 
-Nothing here has been published. Each step below is a decision for the maintainer.
+Maintainer notes, written before the first public release (v1.0.0) and kept for reference. Open items are still open.
 
 ## Only the maintainer can do these
 1. **Pick the name** and check that it is free on GitHub, Hugging Face and as a domain.
