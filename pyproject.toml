@@ -17,7 +17,8 @@ classifiers = [
 
 [project.optional-dependencies]
 full = ["numpy", "pandas"]
-dev = ["ortools"]
+review = ["openpyxl"]
+dev = ["ortools", "openpyxl"]
 
 [project.scripts]
 mfgbench = "mfgbench.__main__:main"

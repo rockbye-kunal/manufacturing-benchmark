@@ -8,3 +8,4 @@ TEMPLATE_SEEDS.json
 data/raw/
 *.egg-info/
 build/
+review_kit/

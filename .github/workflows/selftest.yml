@@ -18,8 +18,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Install OR-Tools (used by the self-test only)
-        run: pip install ortools
+      - name: Install OR-Tools and openpyxl (used by the self-test and the review kit only)
+        run: pip install ortools openpyxl
       - name: Checkers and templates
         run: python -m mfgbench selftest
       - name: Reference answers score 1.0 on the core suite
