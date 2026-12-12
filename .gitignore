@@ -8,3 +8,10 @@ TEMPLATE_SEEDS.json
 data/raw/
 *.egg-info/
 build/
+data/nist/
+data/metropt3/
+data/secom/
+tasks/T03_litho_control_chart/reference.json
+tasks/T05_secom_yield/reference.json
+.env
+.env.*

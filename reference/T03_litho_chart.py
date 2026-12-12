@@ -12,8 +12,12 @@ def read_litho(path):
     rows = []
     for line in Path(path).read_text().splitlines():
         t = line.split()
-        if len(t) == 6 and t[0].isdigit() and t[1].isdigit():
-            rows.append((int(t[0]), int(t[1]), t[2], float(t[3])))
+        ids = [x.removesuffix(".") for x in t[:3]]
+        if len(t) == 6 and all(x.isdigit() for x in ids):
+            rows.append((*map(int,ids), float(t[3])))
+    expected = {(c,w,s) for c in range(1,31) for w in range(1,4) for s in range(1,6)}
+    if len(rows)!=450 or {row[:3] for row in rows}!=expected:
+        raise ValueError("Expected one raw reading per cassette, wafer and site (30 x 3 x 5)")
     return rows
 
 

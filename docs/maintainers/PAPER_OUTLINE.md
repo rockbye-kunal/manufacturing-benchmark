@@ -1,3 +1,5 @@
+> Historical planning document. See [current release guidance](RC2.md) and [validation](../../VALIDATION.md).
+
 # Paper outline (arXiv, then NeurIPS Datasets and Benchmarks)
 
 1. **Introduction.** Models are being deployed into plant work, yet no benchmark tests real operations

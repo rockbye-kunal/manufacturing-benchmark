@@ -1,3 +1,5 @@
+> Historical planning document. See [current release guidance](RC2.md) and [validation](../../VALIDATION.md).
+
 # First baseline runs: models and cost estimate (prepared 5 Dec 2026, nothing spent)
 
 Prices are list prices per 1M tokens, read on 5 Dec 2026 from each provider's own pricing page

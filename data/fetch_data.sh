@@ -22,6 +22,7 @@ csv=$(find metropt3 -iname '*.csv' | head -1)
 [ -n "$csv" ] && [ "$csv" != "metropt3/metropt3.csv" ] && mv "$csv" metropt3/metropt3.csv
 
 cd ..
+python3 data/verify_sources.py
 python3 reference/T03_litho_chart.py
 python3 reference/T05_secom_split.py
 echo "Done. Run: python3 -m tests.test_checkers"

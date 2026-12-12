@@ -1,3 +1,5 @@
+> Historical planning document. See [current release guidance](RC2.md) and [validation](../../VALIDATION.md).
+
 # Before going public
 
 Maintainer notes, written before the first public release (v1.0.0) and kept for reference. Open items are still open.

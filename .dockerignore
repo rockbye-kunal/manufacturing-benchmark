@@ -1,3 +1,8 @@
 results/
 **/__pycache__/
 data/*/
+.git
+.env*
+benchmark-hidden/
+**/TEMPLATE_SEEDS.json
+**/SEEDS.json
