@@ -1,8 +1,0 @@
-{
- "answer": {
-  "mtbf_h": 213.05,
-  "mttr_h": 2.951,
-  "worst_machine": "CNC-06"
- },
- "seed": 9438130110665
-}

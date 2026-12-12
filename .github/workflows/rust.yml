@@ -1,0 +1,25 @@
+name: Rust benchmark
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - run: rustup toolchain install stable --profile minimal --component clippy,rustfmt
+      - run: cargo +stable fmt --check
+      - run: cargo +stable clippy --locked --all-targets -- -D warnings
+      - run: cargo +stable test --locked
+      - run: cargo +stable build --release --locked
+      - name: Check controls and replay
+        run: |
+          target/release/mfgbench audit
+          target/release/mfgbench verify reports/local-smoke
+          target/release/mfgbench run --provider reference --runs 4 --out results
+          target/release/mfgbench verify results/run-*
+          target/release/mfgbench export --offline
+          test "$(wc -l < prompts.jsonl)" -eq 650

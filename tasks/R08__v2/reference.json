@@ -1,8 +1,0 @@
-{
- "answer": {
-  "mtbf_point_h": 8036.666666666667,
-  "mtbf_lower_h": 3608.858385861996,
-  "zero_failure_unit_hours": 13815.510557964275
- },
- "seed": 24951176730696
-}

@@ -1,8 +1,0 @@
-{
- "answer": {
-  "expected_failures": 2.1456025240292895,
-  "riskiest_unit_age_h": 16300.0,
-  "riskiest_unit_prob": 0.27687541974243113
- },
- "seed": 63440691638441
-}
