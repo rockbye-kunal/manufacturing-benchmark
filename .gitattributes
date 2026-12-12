@@ -1,4 +1,2 @@
 * text=auto eol=lf
 *.csv -text
-TASKS_EXPORT.md whitespace=-blank-at-eol
-TASKS_INDEX.csv whitespace=cr-at-eol

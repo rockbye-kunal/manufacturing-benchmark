@@ -1,8 +1,0 @@
-{
- "answer": {
-  "first_signal": 32,
-  "ewma_value": 10.1983079625791,
-  "limit_crossed": 10.167297453915383
- },
- "seed": 114824217031491
-}

@@ -1,9 +1,0 @@
-{
- "answer": {
-  "pct_agreement": 93.33333333333333,
-  "kappa": 0.8672566371681416,
-  "miss_rate": 0.125,
-  "false_alarm_rate": 0.0
- },
- "seed": 207289851885370
-}
